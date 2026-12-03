@@ -1,5 +1,7 @@
 # AgentWorld
 
+**English** | [日本語](README.ja.md)
+
 **AgentWorld is an open-source visual laboratory for building, testing, and evaluating collaborative AI agents powered by Meta Llama.**
 
 ![Grace has surveyed three places, Linus is building, and Mission Control shows the Llama conversation, decisions, validation, tasks, and shared memory. Captured from the v1.1.0 Windows build.](docs/screenshots/v1.1-mission-control.png)
